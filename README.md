@@ -16,5 +16,5 @@
   <a href="https://conrae.atabook.org/">atabook</a>
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=A7RA3L&label=viewers&color=e61f21&style=flat" alt="Profile views"/> 
+  <img src="https://komarev.com/ghpvc/?username=A7RA3L&label=⋆₊♱sunshines&color=e61f21&style=flat" alt="Profile views"/> 
 </p>
