@@ -11,7 +11,7 @@
   please note that these are my old socials, the new ones will be placed here once i'm done re-doing them !!
 </p>
 <p align="center">
-  <a href="https://rentry.co/frostedcomet">rentry</a> ・ 
+  <a href="https://rentry.co/casperification">rentry</a> ・ 
   <a href="https://ji9starrrr.straw.page/">strawpage</a> ・ 
   <a href="https://conrae.atabook.org/">atabook</a>
 </p>
