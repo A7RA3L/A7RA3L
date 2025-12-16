@@ -12,7 +12,7 @@
 </p>
 <p align="center">
   <a href="https://rentry.co/casperification">rentry</a> ・ 
-  <a href="https://ji9starrrr.straw.page/">strawpage</a> ・ 
+  <a href="https://casperification.straw.page">strawpage</a> ・ 
   <a href="https://casperification.atabook.org">atabook</a>
 </p>
 <p align="center">
